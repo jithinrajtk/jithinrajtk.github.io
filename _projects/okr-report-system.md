@@ -6,6 +6,7 @@ keywords: [OKR reporting automation, automated lead report, daily OKR email, lea
 status: live
 built: 2026
 tools: [Claude Code]
+order: 11
 ---
 
 <figure>

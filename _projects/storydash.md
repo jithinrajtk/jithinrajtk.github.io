@@ -6,6 +6,7 @@ keywords: [instagram story monitoring, monitor multiple instagram pages, instagr
 status: live
 built: 2026
 tools: [Claude Code]
+order: 10
 ---
 
 Managing 25+ Instagram pages means checking a lot of things manually — unless you build something that does it instead.

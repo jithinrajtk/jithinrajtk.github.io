@@ -8,11 +8,11 @@ permalink: /projects/
   <a href="/" class="back-link">← Home</a>
   <div class="list-heading">
     <h1>Projects</h1>
-    <p class="list-meta">Updated April 2026</p>
+    <p class="list-meta">Updated December 2026</p>
   </div>
 
   <div class="project-list">
-    {% for project in site.projects %}
+    {% assign sorted = site.projects | sort: 'order' %}{% for project in sorted %}
     <a href="{{ project.url | relative_url }}" class="project-card">
       <div class="project-card-header">
         <span class="project-card-title">{{ project.title }}</span>
