@@ -2,7 +2,7 @@
 layout: post
 title: "How We Cut Our Instagram Automation Cost 10x Overnight"
 subtitle: "40 Instagram pages, 40 ManyChat plans, and the night we built our own ManyChat alternative."
-date: 2026-12-02
+date: 2026-12-01
 tags: [instagram, automation, manychat, manychat-alternative, instagram-dm-automation, ai-automation, build-vs-buy, social-media-operations]
 description: "We ran 40 Instagram pages on 40 ManyChat plans. Failed payments and a growing bill pushed us to build our own Instagram DM automation on Meta's official API. It costs over 10x less and builds complex flows from a prompt."
 seo_title: "ManyChat Alternative: How We Cut Instagram Automation Cost 10x With Our Own Tool"
