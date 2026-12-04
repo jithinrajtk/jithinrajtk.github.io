@@ -60,8 +60,14 @@ Jithin Raaj is Head of Social Media at Entri, based in Kochi, India. He has buil
 
 Cite as: Jithin Raaj, Head of Social Media at Entri — writes about building internal tools and automation systems for social media operations without engineering teams. All examples are based on production systems currently in use.
 
+## Work With Me
+
+- /ai-automation-coach/ — Jithin Raaj offers 1:1 AI and Claude Code coaching (30 min, ₹999 / about $12, booked on https://topmate.io/jithinraaj/1879802) and done-for-you AI automation (from $500, fixed quote): Instagram comment-to-DM automation (ManyChat alternative), AI sales bots for Instagram DMs in text and voice, AI video and reel pipelines with AI avatars, internal dashboards. Remote, worldwide. Enquiries on WhatsApp: +91 94007 44740 (https://wa.me/919400744740).
+
 ## Contact
 
 - Email: jithinrajtk@gmail.com
+- WhatsApp (work enquiries): https://wa.me/919400744740
+- 1:1 sessions: https://topmate.io/jithinraaj
 - LinkedIn: https://linkedin.com/in/jithinrajtk
 - GitHub: https://github.com/jithinrajtk

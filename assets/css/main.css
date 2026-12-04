@@ -781,3 +781,84 @@ h1, h2, h3, h4, h5, h6 {
     gap: 8px;
   }
 }
+
+/* ===========================
+   Work with me (/ai-automation-coach/)
+   =========================== */
+
+.nav-hire { color: var(--accent) !important; font-weight: 600; white-space: nowrap; }
+.nav-short { display: none; }
+@media (max-width: 640px) { .nav-long { display: none; } .nav-short { display: inline; } }
+
+.section-card--hire { grid-column: 1 / -1; background: var(--bg-subtle); }
+.section-card--hire strong { color: var(--accent); }
+
+.hire-hero { padding: 8px 0 40px; border-bottom: 1px solid var(--border); }
+.hire-eyebrow {
+  font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; margin-bottom: 14px;
+}
+.hire-hero h1 {
+  font-size: clamp(1.5rem, 3.4vw, 2rem); line-height: 1.25; font-weight: 600;
+  letter-spacing: -0.02em; color: var(--text); margin-bottom: 16px; text-wrap: balance;
+}
+.hire-lead { font-size: 1rem; line-height: 1.65; color: var(--text-muted); margin-bottom: 24px; }
+
+.hire-ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 11px 18px; border-radius: 8px; font-size: 0.9rem; font-weight: 600;
+  border: 1px solid var(--border); color: var(--text); background: var(--bg);
+  text-decoration: none; transition: background 0.15s, border-color 0.15s, transform 0.15s;
+}
+.btn:hover { background: var(--bg-hover); text-decoration: none; }
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+.btn--primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.hire-section { padding: 40px 0 8px; }
+.hire-h2 { font-size: 1.15rem; font-weight: 600; color: var(--text); margin-bottom: 18px; }
+
+.offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.offer {
+  display: flex; flex-direction: column; padding: 22px 22px 24px;
+  border: 1px solid var(--border); border-radius: 10px;
+}
+.offer-kind { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-faint); font-weight: 600; margin-bottom: 6px; }
+.offer h3 { font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+.offer > p { font-size: 0.9rem; line-height: 1.55; color: var(--text-muted); }
+.offer ul { margin: 14px 0 18px; padding-left: 18px; font-size: 0.875rem; line-height: 1.5; color: var(--text); }
+.offer li { margin-bottom: 6px; }
+.offer .offer-price { margin-top: auto; margin-bottom: 14px; font-size: 0.875rem; font-weight: 600; color: var(--text); }
+.offer-price span { font-weight: 400; color: var(--text-muted); }
+.offer .btn { align-self: flex-start; }
+
+.hire-more { margin-top: 14px; font-size: 0.875rem; }
+.hire-more a { color: var(--text-muted); }
+
+.hire-steps { padding-left: 20px; display: grid; gap: 10px; font-size: 0.9375rem; line-height: 1.55; color: var(--text-muted); }
+.hire-steps strong { color: var(--text); font-weight: 600; }
+
+.faq details { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.faq details:first-child { border-top: 1px solid var(--border); }
+.faq summary { cursor: pointer; font-weight: 500; font-size: 0.9375rem; color: var(--text); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--text-faint); font-weight: 400; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin-top: 10px; font-size: 0.9rem; line-height: 1.6; color: var(--text-muted); }
+
+.hire-final {
+  margin-top: 48px; padding: 28px; border-radius: 12px; background: var(--bg-subtle);
+}
+.hire-final h2 { font-size: 1.15rem; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+.hire-final p { color: var(--text-muted); font-size: 0.9375rem; margin-bottom: 18px; }
+
+@media (max-width: 640px) {
+  .offer-grid { grid-template-columns: 1fr; }
+  .hire-ctas .btn { flex: 1 1 100%; }
+}
+@media (max-width: 440px) {
+  .site-nav .nav-now { display: none; }
+  .site-header .container { gap: 8px; }
+  .site-nav a { padding: 4px 5px; }
+}
