@@ -49,3 +49,19 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Tell Bing (and other IndexNow engines; ChatGPT search uses Bing) about every URL after each deploy.
+  indexnow:
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          KEY=e1b2656f00c3457b9f648b0cf41227bd
+          sleep 30
+          URLS=$(curl -fsSL https://jithinraaj.in/sitemap.xml | grep -o '<loc>[^<]*</loc>' | sed -e 's#<loc>##' -e 's#</loc>##' | jq -R . | jq -s -c .)
+          echo "Submitting $(echo "$URLS" | jq length) URLs"
+          BODY=$(jq -n -c --argjson urls "$URLS" --arg key "$KEY" '{host:"jithinraaj.in", key:$key, keyLocation:("https://jithinraaj.in/"+$key+".txt"), urlList:$urls}')
+          CODE=$(curl -s -o /tmp/resp -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$BODY")
+          echo "IndexNow HTTP $CODE"; cat /tmp/resp || true
+          case "$CODE" in 200|202) ;; *) echo "::warning::IndexNow returned $CODE";; esac

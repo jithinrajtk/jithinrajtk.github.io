@@ -36,6 +36,8 @@ defaults:
       type: "services"
     values:
       layout: "landing"
+      no_ads: true
+      image: /assets/images/og-work.jpg
 
 plugins:
   - jekyll-feed
