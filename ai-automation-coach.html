@@ -14,9 +14,6 @@ whatsapp: "919400744740"
 whatsapp_text: "Hi Jithin, I found you on jithinraaj.in. I'd like to talk about "
 topmate: "https://topmate.io/jithinraaj/1879802"
 topmate_profile: "https://topmate.io/jithinraaj"
-price_coaching_usd: 12
-price_coaching_inr: "999"
-price_build_usd: 500
 
 faq:
   - q: "Do I need to know how to code for 1:1 coaching?"
@@ -26,11 +23,45 @@ faq:
   - q: "What can you build for my business?"
     a: "Instagram comment-to-DM automation (an alternative to ManyChat), AI sales bots that answer DMs in text and voice and hand hot leads to your team, AI video and reel pipelines including AI avatar videos, WhatsApp message writers and internal dashboards."
   - q: "How much does a done-for-you project cost?"
-    a: "Projects start at $500. After a free 15-minute chat I send a fixed quote, so the price does not change halfway through."
+    a: "Every project is quoted separately. After a free 15-minute chat I send a fixed quote, so the price does not change halfway through."
   - q: "Do I own what you build?"
     a: "Yes. The code, the accounts and the server run in your name. You get a walkthrough at handover, so you are not locked in to me."
+  - q: "Do you offer agentic AI mentorship?"
+    a: "Yes. In 1:1 sessions you learn to plan and build AI agents that take a goal, use tools and hand over to a person when they should. We build on a real task from your work, with Claude Code, and no coding background is needed."
+    link: /agentic-ai-mentorship/
+    link_text: "Agentic AI mentorship"
+  - q: "Can you be my Claude Code mentor?"
+    a: "Yes. Every tool on this site was built with Claude Code, including one app with over 1,200 commits. I coach founders, marketers and operations people to build the same way."
+    link: /claude-code-mentor/
+    link_text: "Claude Code mentor"
+  - q: "Do you coach vibe coding for beginners?"
+    a: "Yes. We take your idea from a first working version to something your team can rely on: real data, hosting, access rules and knowing when it breaks."
+    link: /vibe-coding-coach/
+    link_text: "Vibe coding coach"
+  - q: "Can you build an AI sales agent for my Instagram DMs?"
+    a: "Yes. It answers questions in text or voice from your own FAQs, qualifies the lead and hands ready buyers to your team on WhatsApp, using Meta's official API."
+    link: /ai-sales-agent-instagram/
+    link_text: "AI sales agent for Instagram"
+  - q: "Can you build a ManyChat alternative for my pages?"
+    a: "Yes. The system I built runs comment-to-DM automation for 40 Instagram pages for over 10x less than 40 ManyChat plans, and new flows come from a plain-English prompt."
+    link: /manychat-alternative-developer/
+    link_text: "Custom ManyChat alternative"
+  - q: "Can you automate AI videos and reels, including AI avatars?"
+    a: "Yes. A pipeline takes a topic to a finished reel: checked script, AI voice, AI avatar or motion graphics, sound mix, render and an approval queue."
+    link: /ai-video-automation/
+    link_text: "AI video automation"
+  - q: "Do you build WhatsApp AI automation?"
+    a: "Yes: AI that writes campaign messages in your house style in several languages, AI replies with a human hand-off, and lead routing, on the official WhatsApp Business API."
+    link: /whatsapp-ai-automation/
+    link_text: "WhatsApp AI automation"
+  - q: "Can you automate work for a social media team?"
+    a: "Yes. I have run a multi-page social team for eight years and built its hub, monitoring, auto-replies and reports. I build the same kind of tools for other teams."
+    link: /ai-automation-for-social-media-teams/
+    link_text: "Automation for social media teams"
   - q: "Do you work with clients outside India?"
     a: "Yes. Everything is remote. I am in Kochi, India (IST, UTC+5:30), and the hours overlap well with Europe, the Middle East, Asia and Australia, and with mornings in the US."
+    link: /hire-ai-automation-expert/
+    link_text: "Hire a remote AI automation expert"
 ---
 
 {% capture wa_link %}https://wa.me/{{ page.whatsapp }}?text={{ page.whatsapp_text | url_encode }}{% endcapture %}
@@ -61,7 +92,7 @@ faq:
           <li>Instagram, WhatsApp and lead-flow automation</li>
           <li>You keep the code and a plan for what to build next</li>
         </ul>
-        <p class="offer-price">30 minutes · ₹{{ page.price_coaching_inr }} <span>(about ${{ page.price_coaching_usd }})</span></p>
+        <p class="offer-price">Timing and price on Topmate</p>
         <a class="btn btn--primary" href="{{ page.topmate }}" target="_blank" rel="noopener" data-umami-event="topmate-click" data-umami-event-where="offer" onclick="window.gtag && gtag('event','topmate_click',{where:'offer'})">Book on Topmate</a>
       </div>
       <div class="offer">
@@ -74,7 +105,7 @@ faq:
           <li>AI video and reel pipelines, including AI avatar videos</li>
           <li>Internal dashboards and automated daily reports</li>
         </ul>
-        <p class="offer-price">Projects from ${{ page.price_build_usd }} · fixed quote after a free 15-min chat</p>
+        <p class="offer-price">Fixed quote after a free 15-minute chat</p>
         <a class="btn btn--primary" href="{{ wa_link | strip }}" target="_blank" rel="noopener" data-umami-event="whatsapp-click" data-umami-event-where="offer" onclick="window.gtag && gtag('event','whatsapp_click',{where:'offer'})">Tell me what to build</a>
       </div>
     </div>
@@ -119,7 +150,7 @@ faq:
       {% for item in page.faq %}
       <details>
         <summary>{{ item.q }}</summary>
-        <p>{{ item.a }}</p>
+        <p>{{ item.a }}{% if item.link %} <a href="{{ item.link }}" class="faq-more">{{ item.link_text }} →</a>{% endif %}</p>
       </details>
       {% endfor %}
     </div>
@@ -160,14 +191,11 @@ faq:
           {
             "@type": "Offer",
             "itemOffered": { "@type": "Service", "name": "1:1 AI and Claude Code coaching", "serviceType": "AI coaching", "areaServed": "Worldwide" },
-            "price": "999",
-            "priceCurrency": "INR",
             "url": "{{ page.topmate }}"
           },
           {
             "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Done-for-you AI automation", "serviceType": "AI automation development", "areaServed": "Worldwide" },
-            "priceSpecification": { "@type": "PriceSpecification", "minPrice": "{{ page.price_build_usd }}", "priceCurrency": "USD" }
+            "itemOffered": { "@type": "Service", "name": "Done-for-you AI automation", "serviceType": "AI automation development", "areaServed": "Worldwide" }
           }
         ]
       }

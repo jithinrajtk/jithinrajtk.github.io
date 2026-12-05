@@ -16,6 +16,9 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  services:
+    output: true
+    permalink: /:name/
 
 defaults:
   - scope:
@@ -28,6 +31,11 @@ defaults:
       type: "projects"
     values:
       layout: "project"
+  - scope:
+      path: ""
+      type: "services"
+    values:
+      layout: "landing"
 
 plugins:
   - jekyll-feed
@@ -41,3 +49,10 @@ exclude:
   - node_modules
   - vendor
   - "*.sh"
+
+# Work-with-me contact, shared by /ai-automation-coach/ and the _services pages
+hire:
+  whatsapp: "919400744740"
+  whatsapp_display: "+91 94007 44740"
+  topmate: "https://topmate.io/jithinraaj/1879802"
+  topmate_profile: "https://topmate.io/jithinraaj"

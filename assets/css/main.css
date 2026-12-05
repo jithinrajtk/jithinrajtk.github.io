@@ -862,3 +862,18 @@ h1, h2, h3, h4, h5, h6 {
   .site-header .container { gap: 8px; }
   .site-nav a { padding: 4px 5px; }
 }
+
+/* Service landing pages (_services) */
+.crumbs { font-size: 0.8125rem; color: var(--text-faint); margin-bottom: 18px; }
+.crumbs a { color: var(--text-muted); text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.landing-body { padding-top: 32px; }
+.landing-body table { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin: 8px 0 20px; }
+.landing-body th, .landing-body td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.landing-body th { font-weight: 600; color: var(--text); background: var(--bg-subtle); }
+.related { margin-top: 40px; }
+.related ul { list-style: none; padding: 0; display: grid; gap: 6px; font-size: 0.875rem; }
+.related a { color: var(--text-muted); }
+.related a:hover { color: var(--text); }
+.faq-more { white-space: nowrap; color: var(--accent); text-decoration: none; font-weight: 500; }
+.faq-more:hover { text-decoration: underline; }
