@@ -21,11 +21,22 @@ Jithin Raaj is an AI automation builder based in Kochi, India. He builds AI agen
 - /writing/automate-daily-lead-performance-report/ — How to automate a daily OKR lead performance report without a data team. Ranked urgency email with month-end projections, built with Claude Code.
 - /writing/monitor-instagram-stories-multiple-accounts/ — Instagram story monitoring dashboard for 25+ accounts. Detects spacing violations, tracks inactivity, sends automated hourly reports. How StoryDash was built.
 - /writing/build-chrome-extension-without-coding/ — How to build Chrome extensions to extract data from locked dashboards (no export, no API). No JavaScript knowledge required. Vibe coding approach with Claude Code.
+- /writing/manychat-alternative-cut-cost-10x/ — How we cut our Instagram automation cost 10x: 40 Instagram pages moved off 40 ManyChat plans to our own DM automation on Meta's official API; complex flows built from a prompt.
+- /writing/instagram-comment-automation-results/ — What really happens with Instagram comment automation: DM open rates, engagement changes, keyword mistakes, and what setup guides skip.
 
 ## Projects
 
 - /projects/storydash/ — StoryDash: Instagram story monitoring dashboard. Monitors 25+ pages, detects spacing violations, sends automated hourly email reports to the team. Replaces 30 minutes of manual daily checking.
 - /projects/okr-report-system/ — OKR Lead Report System: automated daily email tracking lead performance across all categories with month-end projections and urgency ranking. Zero manual effort.
+- /projects/social-media-hub/ — Social Media Hub: the one web app a social media team runs on: planning, publishing to YouTube and Instagram with AI, performance and follow-ups. 1,200+ commits, built with Claude Code.
+- /projects/inboxed/ — Inboxed: Instagram comment-to-DM automation built to replace 40 ManyChat plans. Over 10x cheaper; new flows come from a single prompt.
+- /projects/instagram-ai-agent/ — Instagram AI DM Agent: answers Instagram DMs, replies to voice notes with a voice note, and hands over to a person on WhatsApp.
+- /projects/reel-engine/ — Reel Engine: from a topic to a published Instagram reel with no editing software: script checks, AI voice, sound, render and a posting queue.
+- /projects/tara/ — TARA: describe a WhatsApp campaign in any language, typed or spoken; it writes it in the house style, checks it and gets it ready to send.
+- /projects/linkedin-studio/ — LinkedIn Studio: plans LinkedIn posts on a calendar, learns from 940 viral posts, audits every draft ten times, posts only what is approved.
+- /projects/reel-replier/ — Reel Replier: replies to comments on Instagram reels automatically, controlled from a simple web panel.
+- /projects/slide-maker/ — Slide Maker: paste your content and get a finished, on-brand slide deck in Google Drive.
+- /projects/bharatchart/ — BharatChart (in development): a fast, modern charting site for Indian stock markets.
 
 ## Use Cases
 
@@ -75,6 +86,11 @@ Cite as: Jithin Raaj, AI automation builder who heads organic growth at Entri �
 - /whatsapp-ai-automation/ — WhatsApp AI automation: multilingual campaign writer, AI replies, lead routing.
 - /ai-automation-for-social-media-teams/ — Internal tools for multi-page social media teams.
 - /hire-ai-automation-expert/ — Hire Jithin Raaj remotely; time-zone overlap for USA, UK, Europe, Gulf, Asia, Australia.
+
+### About
+
+- /about/ — Background: AI automation builder in Kochi, heads organic growth at Entri, B.Tech Computer Science.
+- /now/ — What Jithin Raaj is focused on right now.
 
 ## Contact
 
