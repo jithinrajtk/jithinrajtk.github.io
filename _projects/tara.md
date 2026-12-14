@@ -7,6 +7,17 @@ status: live
 built: 2026
 tools: [Claude Code]
 order: 3
+service_url: /whatsapp-ai-automation/
+service_label: "Want AI-written WhatsApp campaigns for your team? See the service"
+faqs:
+  - q: "What is TARA?"
+    a: "TARA is an AI tool built by Jithin Raaj that writes WhatsApp marketing messages in a team's house style from a short brief, typed or spoken."
+  - q: "How much time does it save?"
+    a: "Writing one WhatsApp marketing message used to take about half an hour. With TARA it takes two to three minutes."
+  - q: "Which languages does TARA work in?"
+    a: "Briefs can be given in Malayalam, Tamil, Telugu, Hindi or English, typed or as a voice note."
+  - q: "Can I get a tool like TARA for my business?"
+    a: "Yes. Jithin Raaj builds WhatsApp AI automation, including campaign writers, AI replies and lead routing, with a fixed quote after a free 15-minute chat."
 ---
 
 Writing one WhatsApp marketing message used to take about half an hour. With TARA it takes two to three minutes.

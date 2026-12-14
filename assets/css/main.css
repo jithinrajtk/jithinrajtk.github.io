@@ -881,3 +881,5 @@ h1, h2, h3, h4, h5, h6 {
 .related a:hover { color: var(--text); }
 .faq-more { white-space: nowrap; color: var(--accent); text-decoration: none; font-weight: 500; }
 .faq-more:hover { text-decoration: underline; }
+
+.project-cta { margin-top: 28px; }

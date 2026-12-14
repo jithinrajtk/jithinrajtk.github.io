@@ -8,6 +8,15 @@ built: 2026
 tools: [Claude Code]
 order: 6
 image: /assets/images/prompt-built-automation-flow.jpg
+service_url: /hire-ai-automation-expert/
+service_label: "Want an AI content studio like this? Hire me"
+faqs:
+  - q: "What is LinkedIn Studio?"
+    a: "LinkedIn Studio is a private AI tool built by Jithin Raaj that plans LinkedIn posts on a calendar, drafts them from a model of 940 high-performing posts, audits every draft up to ten times, and posts only what he approves."
+  - q: "How does it avoid posts that sound like AI?"
+    a: "Every draft goes through up to ten audit passes for clich\u00e9s, facts, hooks, voice, and what a reader might read between the lines."
+  - q: "Does it post automatically?"
+    a: "No. Nothing posts until it is approved."
 ---
 
 Most AI-written posts read like AI-written posts. This studio exists to make sure mine never do.

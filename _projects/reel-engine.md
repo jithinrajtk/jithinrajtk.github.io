@@ -7,6 +7,17 @@ status: live
 built: 2026
 tools: [Claude Code]
 order: 4
+service_url: /ai-video-automation/
+service_label: "Want an AI reel pipeline for your brand? See the service"
+faqs:
+  - q: "What is Reel Engine?"
+    a: "Reel Engine is an AI pipeline built by Jithin Raaj that turns a topic into a finished Instagram reel with no editing software: script, fact and tone checks, AI voice, sound mix, video render, cover and a posting queue."
+  - q: "Does it post reels without a human?"
+    a: "No. Every reel waits in a queue and is published only after a person approves it."
+  - q: "How does it keep AI voice costs low?"
+    a: "When one line fails a check, it re-records only that line instead of the whole script."
+  - q: "Can I get an AI reel pipeline for my brand?"
+    a: "Yes. Jithin Raaj builds AI video and reel pipelines for brands, with a fixed quote after a free 15-minute chat."
 ---
 
 Pick a topic. A few hours later there is a finished reel in the queue, ready for a final yes.
