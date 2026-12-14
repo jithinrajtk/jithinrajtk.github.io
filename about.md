@@ -2,8 +2,8 @@
 layout: page
 title: About
 permalink: /about/
-seo_title: "About Jithin Raaj — Head of Social at Entri"
-description: "Jithin Raaj is Head of Social at Entri with 8 years of experience building social media operations across YouTube, Instagram, and Facebook in 5 languages. B.Tech Computer Science. Builds internal automation tools to solve real operational problems."
+seo_title: "About Jithin Raaj: AI Automation Builder, Head of Social at Entri"
+description: "Jithin Raaj builds AI agents and automation for businesses and is Head of Social at Entri with 8 years of experience building social media operations across YouTube, Instagram, and Facebook in 5 languages. B.Tech Computer Science. Builds internal automation tools to solve real operational problems."
 keywords: [Jithin Raaj, Head of Social Entri, social media team lead, automation expert, social media operations, Kochi, internal tools, vibe coding]
 ---
 

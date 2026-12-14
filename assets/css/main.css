@@ -267,6 +267,10 @@ img {
   max-width: 540px;
 }
 
+.home-bio p + p {
+  margin-top: 12px;
+}
+
 .home-bio a {
   color: var(--text);
   text-decoration: underline;
