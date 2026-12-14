@@ -2,14 +2,14 @@
 layout: page
 title: About
 permalink: /about/
-seo_title: "About Jithin Raaj: AI Automation Builder, Head of Social at Entri"
-description: "Jithin Raaj builds AI agents and automation for businesses and is Head of Social at Entri with 8 years of experience building social media operations across YouTube, Instagram, and Facebook in 5 languages. B.Tech Computer Science. Builds internal automation tools to solve real operational problems."
-keywords: [Jithin Raaj, Head of Social Entri, social media team lead, automation expert, social media operations, Kochi, internal tools, vibe coding]
+seo_title: "About Jithin Raaj: AI Automation Builder, Heads Organic Growth at Entri"
+description: "Jithin Raaj builds AI agents and automation for businesses and heads organic growth at Entri, with 8 years building the organic operation across YouTube, Instagram, and Facebook in 5 languages. B.Tech Computer Science. Builds internal automation tools to solve real operational problems."
+keywords: [Jithin Raaj, organic growth Entri, AI automation builder, automation expert, organic growth, Kochi, internal tools, vibe coding]
 ---
 
-Heading Social Media at [Entri](https://entri.app).
+Heading organic growth at [Entri](https://entri.app).
 
-Eight years building the social operation from scratch — YouTube, Instagram, and Facebook across 5 languages. Joined when the company was 13 people. The team is 42 now.
+Eight years building the organic operation from scratch — YouTube, Instagram, and Facebook across 5 languages. Joined when the company was 13 people. The team is 42 now.
 
 Somewhere along the way, the problems got too big for spreadsheets. So started building tools. Dashboards that track everything in real time. Monitoring systems that catch issues before anyone notices. Reports that go out every morning without anyone sending them. That side of the work has become just as natural as the marketing.
 
